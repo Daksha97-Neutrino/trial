@@ -1,0 +1,169 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEON ARENA | Battle</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="page">
+
+    <header>
+        <div class="logo">NEON<span>ARENA</span></div>
+        <div class="status">
+            <span class="status-dot"></span>
+            SYSTEM ONLINE
+        </div>
+    </header>
+
+    <main>
+
+        <section class="intro">
+            <p class="eyebrow">THE ULTIMATE CHALLENGE</p>
+            <h1>STONE <span>•</span> PAPER <span>•</span> SCISSORS</h1>
+            <p class="description">
+                Challenge the machine. Outsmart the algorithm.
+            </p>
+        </section>
+
+        <section class="game-card">
+
+            <div class="game-top">
+                <div>
+                    <p class="small-label">GAME MODE</p>
+                    <h2>CLASSIC BATTLE</h2>
+                </div>
+
+                <div class="round">
+                    FIRST TO 5
+                </div>
+            </div>
+
+            <div class="difficulty">
+                <p class="small-label">SELECT DIFFICULTY</p>
+
+                <div class="levels">
+                    <button class="level active" data-level="easy">
+                        EASY
+                    </button>
+
+                    <button class="level" data-level="medium">
+                        MEDIUM
+                    </button>
+
+                    <button class="level" data-level="hard">
+                        HARD
+                    </button>
+                </div>
+
+                <p id="difficultyInfo">
+                    Random computer moves
+                </p>
+            </div>
+
+            <div class="scoreboard">
+
+                <div class="score-box player-box">
+                    <p>PLAYER</p>
+                    <h2 id="playerScore">0</h2>
+                    <span>YOU</span>
+                </div>
+
+                <div class="versus">VS</div>
+
+                <div class="score-box bot-box">
+                    <p>COMPUTER</p>
+                    <h2 id="computerScore">0</h2>
+                    <span>AI OPPONENT</span>
+                </div>
+
+            </div>
+
+            <div class="battle-area">
+
+                <div class="fighter">
+                    <div class="avatar player-avatar">
+                        <span id="playerMove">?</span>
+                    </div>
+                    <p>YOUR MOVE</p>
+                </div>
+
+                <div class="battle-line">
+                    <span>⚡</span>
+                </div>
+
+                <div class="fighter">
+                    <div class="avatar bot-avatar">
+                        <span id="computerMove">?</span>
+                    </div>
+                    <p>AI MOVE</p>
+                </div>
+
+            </div>
+
+            <div class="result-panel">
+                <p class="small-label">BATTLE RESULT</p>
+                <h2 id="result">READY TO PLAY?</h2>
+                <p id="resultMessage">
+                    Choose your move to start the battle.
+                </p>
+            </div>
+
+            <div class="selection">
+
+                <p class="small-label">CHOOSE YOUR MOVE</p>
+
+                <div class="move-buttons">
+
+                    <button class="move" data-move="stone">
+                        <span>✊</span>
+                        <small>STONE</small>
+                    </button>
+
+                    <button class="move" data-move="paper">
+                        <span>✋</span>
+                        <small>PAPER</small>
+                    </button>
+
+                    <button class="move" data-move="scissors">
+                        <span>✌️</span>
+                        <small>SCISSORS</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="footer-controls">
+
+                <div class="streak">
+                    WIN STREAK <strong id="streak">0</strong>
+                </div>
+
+                <button id="resetBtn" class="reset-btn">
+                    ↻ NEW GAME
+                </button>
+
+            </div>
+
+        </section>
+
+        <footer>
+            NEON ARENA <span>•</span> THINK FAST. PLAY SMART.
+        </footer>
+
+    </main>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
